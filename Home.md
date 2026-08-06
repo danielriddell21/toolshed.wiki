@@ -6,6 +6,8 @@ A collection of terminal toys and generative tools, written in Go. Fractals you 
 
 Eleven binaries, one module, no fuss.
 
+![the fractal explorer](https://raw.githubusercontent.com/danielriddell21/toolshed/trunk/docs/img/fractal.gif)
+
 ## Tools
 
 ### Visual & generative
