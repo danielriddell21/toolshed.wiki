@@ -1,6 +1,6 @@
 # toolshed
 
-> *A shed full of terminal toys.*
+> *toolshed* — a shed full of terminal toys.
 
 A collection of terminal toys and generative tools, written in Go. Fractals you can fly through, simulations that paint themselves, a maze solver that shows its work, and a handful of small ambient things to leave running in a corner of the screen.
 
