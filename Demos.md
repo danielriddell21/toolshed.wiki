@@ -1,7 +1,7 @@
 # Demos
 
 Recordings of every tool. Each GIF is generated from a [VHS][vhs] tape in
-[`docs/tapes/`](tapes); regenerate them with:
+[`docs/tapes/`](https://github.com/danielriddell21/toolshed/tree/trunk/docs/tapes); regenerate them with:
 
 ```sh
 scripts/render-demos.sh
